@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T01:32:11.919Z",
+  "updated": "2026-12-08T04:23:06.322Z",
   "site": {
     "title": "PortWatch VI",
     "heroImage": "assets/img/hero-miami.jpg"
@@ -3575,7 +3575,7 @@
       "desc": "CLI and desktop app: models to glTF, textures and map data from your own install.",
       "stats": {
         "stars": 178,
-        "pushedAt": "2026-12-08T01:28:49Z"
+        "pushedAt": "2026-12-08T01:54:34Z"
       }
     },
     {
@@ -3646,7 +3646,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1093,
+        "stars": 1094,
         "pushedAt": "2026-12-07T13:08:31Z"
       }
     },
@@ -3854,7 +3854,7 @@
       "language": "Rust",
       "stars": 85,
       "createdAt": "2026-11-26T15:13:55Z",
-      "pushedAt": "2026-12-08T01:24:48Z",
+      "pushedAt": "2026-12-08T04:24:08Z",
       "defaultBranch": "main",
       "sources": [
         "GitHub search"
@@ -3979,7 +3979,7 @@
       "language": "Rust",
       "stars": 43,
       "createdAt": "2026-11-23T00:25:30Z",
-      "pushedAt": "2026-12-08T00:31:22Z",
+      "pushedAt": "2026-12-08T04:25:29Z",
       "defaultBranch": "main",
       "sources": [
         "GitHub search"
@@ -4565,7 +4565,7 @@
       "id": "auto-clone-networks",
       "pattern": "Networks of cloned repos",
       "label": "",
-      "count": 95,
+      "count": 96,
       "reason": "Installer lures and re-uploads sharing a name or description across several repos. Flagged automatically by the scout.",
       "members": [
         "FREE-GTA6-LOADING/.github",
@@ -4662,7 +4662,8 @@
         "AlexandruRO45/daaaamn",
         "Poomfh6tfj/larp-amd",
         "55-x/Parrot-Launcher",
-        "dsmdcb/larp-custon"
+        "dsmdcb/larp-custon",
+        "YXHXianYu/larp"
       ]
     },
     {
@@ -11302,6 +11303,13 @@
       "pushedAt": "2026-12-07T18:39:43Z"
     },
     {
+      "repo": "JimmyMcThiccus/FF7-Rebirth-Mesh-Shaderless-patch",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-08",
+      "pushedAt": "2026-11-19T17:26:04Z"
+    },
+    {
       "repo": "DinosaurPlanetRecomp/dino-recomp",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
@@ -11310,6 +11318,31 @@
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-08",
+      "kind": "new",
+      "text": "Scout spotted anonyguyidk/Y (possible effort, substance 48)."
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "new",
+      "text": "Scout spotted IvyNotFound/FloridaNeXT (possible effort, substance 56)."
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "new",
+      "text": "Scout spotted Pawnik/XSE (possible effort, substance 71)."
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "new",
+      "text": "Scout spotted adamirshad/sable (possible effort, substance 46)."
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "new",
+      "text": "Scout spotted Bebrik229/VIctory-NVIDIA-Hybrid (possible effort, substance 68)."
+    },
     {
       "date": "2026-12-08",
       "kind": "new",
@@ -11324,6 +11357,11 @@
       "date": "2026-12-08",
       "kind": "new",
       "text": "Scout spotted mavis140/mavis-9070xt (possible effort, substance 56)."
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "new",
+      "text": "Scout spotted dankxylese/LeoTux (possible effort, substance 73)."
     },
     {
       "date": "2026-12-08",
@@ -11354,11 +11392,6 @@
       "date": "2026-12-08",
       "kind": "new",
       "text": "Scout spotted cbw2580147369-commits/victory-arc-b580 (possible effort, substance 56)."
-    },
-    {
-      "date": "2026-12-08",
-      "kind": "new",
-      "text": "Scout spotted dankxylese/LeoTux (possible effort, substance 70)."
     },
     {
       "date": "2026-12-08",
@@ -11408,27 +11441,27 @@
     {
       "date": "2026-12-08",
       "kind": "new",
-      "text": "Scout spotted AntiDajjal/m0-mod-menu (possible effort, substance 77)."
-    },
-    {
-      "date": "2026-12-08",
-      "kind": "new",
       "text": "Scout spotted lukinhasnojento/gta6-port-knowledge (possible effort, substance 61)."
     },
     {
       "date": "2026-12-08",
       "kind": "new",
-      "text": "Scout spotted imyatesy-cmd/gta6-pc-tracker (possible effort, substance 36)."
+      "text": "Scout spotted Caionickpi/KaynVI-Fork-GTA6 (possible effort, substance 50)."
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "new",
+      "text": "Scout spotted AntiDajjal/m0-mod-menu (possible effort, substance 77)."
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "new",
+      "text": "Scout spotted imyatesy-cmd/gta6-pc-tracker (possible effort, substance 35)."
     },
     {
       "date": "2026-12-08",
       "kind": "new",
       "text": "Scout spotted anonymousm3/HappyNvidia (possible effort, substance 43)."
-    },
-    {
-      "date": "2026-12-08",
-      "kind": "new",
-      "text": "Scout spotted ReZOnGithub/VIctory-lap (possible effort, substance 91)."
     },
     {
       "date": "2026-12-08",
@@ -11453,7 +11486,7 @@
     {
       "date": "2026-12-08",
       "kind": "new",
-      "text": "Scout spotted caiocpl/victory-low-end (possible effort, substance 78)."
+      "text": "Scout spotted caiocpl/victory-low-end (possible effort, substance 76)."
     },
     {
       "date": "2026-12-08",
@@ -11518,7 +11551,7 @@
     {
       "date": "2026-12-08",
       "kind": "new",
-      "text": "Scout spotted parkzinc/chemikl-project-launcher (possible effort, substance 37)."
+      "text": "Scout spotted parkzinc/chemikl-project-launcher (possible effort, substance 36)."
     },
     {
       "date": "2026-12-08",
@@ -11559,6 +11592,11 @@
       "date": "2026-12-08",
       "kind": "new",
       "text": "Scout spotted ajufeng/mandy-copy (possible effort, substance 83)."
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "new",
+      "text": "Scout spotted MatyEjsr/xcl-ultimate (possible effort, substance 93)."
     },
     {
       "date": "2026-12-08",
@@ -11673,42 +11711,12 @@
     {
       "date": "2026-12-08",
       "kind": "new",
-      "text": "Scout spotted Slaktarn700/SlaktarnVI (possible effort, substance 65)."
+      "text": "Scout spotted letilav0/VISE (possible effort, substance 77)."
     },
     {
       "date": "2026-12-08",
       "kind": "new",
-      "text": "Scout spotted gitlab.com/Ahmet-Dedeler/GTA6-Asset-Info (substance 44)."
-    },
-    {
-      "date": "2026-12-08",
-      "kind": "new",
-      "text": "Scout spotted gitlab.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering (substance 52)."
-    },
-    {
-      "date": "2026-12-08",
-      "kind": "new",
-      "text": "Scout spotted gitlab.com/Xbygone/victory-bygone (substance 53)."
-    },
-    {
-      "date": "2026-12-08",
-      "kind": "new",
-      "text": "Scout spotted gitlab.com/Xbygone/victory-bygone-deletion_scheduled-89606450 (substance 44)."
-    },
-    {
-      "date": "2026-12-08",
-      "kind": "new",
-      "text": "Scout spotted gitlab.com/Ahmet-Dedeler/OpenScarlett (substance 39)."
-    },
-    {
-      "date": "2026-12-08",
-      "kind": "new",
-      "text": "Scout spotted gitlab.com/Ahmet-Dedeler/SixNG (substance 52)."
-    },
-    {
-      "date": "2026-12-08",
-      "kind": "new",
-      "text": "Scout spotted gitlab.com/Ahmet-Dedeler/Percy6Stars (substance 44)."
+      "text": "Scout spotted Slaktarn700/SlaktarnVI (possible effort, substance 68)."
     }
   ],
   "history": [
@@ -11896,9 +11904,9 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-08T01:32:11.919Z",
-    "lastSummary": "17 refreshed, 0 READMEs changed, 155 new candidates, 0 flagged.",
-    "lastDmcaCheck": "2026-12-08T01:32:11.919Z",
+    "lastRun": "2026-12-08T04:23:06.322Z",
+    "lastSummary": "17 refreshed, 0 READMEs changed, 150 new candidates, 1 flagged, 6 errors.",
+    "lastDmcaCheck": "2026-12-08T04:23:06.322Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
@@ -12066,7 +12074,7 @@
     {
       "title": "Mudahar: PS5 emulation could let GTA 6 run on PC before a native release",
       "outlet": "SomeOrdinaryGamers on MSN",
-      "link": "https://www.msn.com/en-us/gaming/gaming-platforms/mudahar-ps5-emulation-could-let-gta-6-run-on-pc-before-a-native-release/vi-AA2fJT6u",
+      "link": "https://www.msn.com/en-us/gaming/pc-games/mudahar-ps5-emulation-could-let-gta-6-run-on-pc-before-a-native-release/vi-AA2fJT6u",
       "date": "2026-12-07T02:50:42.000Z",
       "via": "Bing News"
     },
