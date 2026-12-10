@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T05:01:15.664Z",
+  "updated": "2026-12-10T08:14:45.778Z",
   "site": {
     "title": "PortWatch VI",
     "heroImage": "assets/img/hero-miami.jpg"
@@ -3028,7 +3028,7 @@
         "openIssues": 1,
         "createdAt": "2026-11-22T14:40:55Z",
         "pushedAt": "2026-12-08T05:52:26Z",
-        "commits7d": 76,
+        "commits7d": 75,
         "archived": false,
         "missing": false
       },
@@ -3594,7 +3594,7 @@
       "kind": "Archive explorer",
       "desc": "Windows RPF explorer with model, texture, audio and video previews. Leonida builds on its decoders.",
       "stats": {
-        "stars": 121,
+        "stars": 122,
         "pushedAt": "2026-11-24T07:58:59Z"
       }
     },
@@ -3852,7 +3852,7 @@
       "name": "MiniVI",
       "description": "MiniXS (formerly MiniVI): minimal-footprint (lowest VRAM & RAM) NVIDIA & AMD Xbox Series / GDK Direct3D 12 compatibility runtime for Windows. Clean-room source-only repository (GPL-3.0-or-later).",
       "language": "Rust",
-      "stars": 188,
+      "stars": 222,
       "createdAt": "2026-11-26T15:13:55Z",
       "pushedAt": "2026-12-10T02:36:58Z",
       "defaultBranch": "main",
@@ -3927,7 +3927,7 @@
       "name": "vesper",
       "description": "AMD Radeon (RDNA 2+) Windows x64 DirectX 12 compatibility and renderer-porting runtime for Xbox Series titles. Native 1440p + FSR 4.1.",
       "language": "Rust",
-      "stars": 176,
+      "stars": 177,
       "createdAt": "2026-11-27T22:14:32Z",
       "pushedAt": "2026-12-05T07:54:26Z",
       "defaultBranch": "main",
@@ -4565,7 +4565,7 @@
       "id": "auto-clone-networks",
       "pattern": "Networks of cloned repos",
       "label": "",
-      "count": 99,
+      "count": 100,
       "reason": "Installer lures and re-uploads sharing a name or description across several repos. Flagged automatically by the scout.",
       "members": [
         "FREE-GTA6-LOADING/.github",
@@ -4666,7 +4666,8 @@
         "YXHXianYu/larp",
         "Deathedit/larp",
         "vividd034-beep/larp-amd",
-        "ExzoTikStyle/larp"
+        "ExzoTikStyle/larp",
+        "ozqari/larp-2060"
       ]
     },
     {
@@ -9704,13 +9705,6 @@
       "seenAt": "2026-12-01"
     },
     {
-      "repo": "zortos293/Lichii",
-      "reason": "off-topic (not about GTA VI or Xbox Series)",
-      "auto": true,
-      "seenAt": "2026-12-01",
-      "pushedAt": "2026-12-01T13:50:51Z"
-    },
-    {
       "repo": "Trackfitzfunicular/GTA-VI-Victory-Nvidia-AMD-Recompile",
       "reason": "no real README",
       "auto": true,
@@ -11783,6 +11777,20 @@
       "pushedAt": "2026-12-10T04:52:42Z"
     },
     {
+      "repo": "zortos293/Lichii",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-10",
+      "pushedAt": "2026-12-10T08:00:59Z"
+    },
+    {
+      "repo": "STS78721/WildWinds",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-10",
+      "pushedAt": "2026-12-09T18:30:11Z"
+    },
+    {
       "repo": "DinosaurPlanetRecomp/dino-recomp",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
@@ -11834,17 +11842,17 @@
     {
       "date": "2026-12-10",
       "kind": "new",
+      "text": "Scout spotted imyatesy-cmd/gta6-pc-tracker (possible effort, substance 36)."
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "new",
       "text": "Scout spotted lukinhasnojento/gta6-port-knowledge (possible effort, substance 61)."
     },
     {
       "date": "2026-12-10",
       "kind": "new",
       "text": "Scout spotted AntiDajjal/m0-mod-menu (possible effort, substance 80)."
-    },
-    {
-      "date": "2026-12-10",
-      "kind": "new",
-      "text": "Scout spotted imyatesy-cmd/gta6-pc-tracker (possible effort, substance 35)."
     },
     {
       "date": "2026-12-10",
@@ -11909,7 +11917,7 @@
     {
       "date": "2026-12-10",
       "kind": "new",
-      "text": "Scout spotted JaumeMarRib/foxhound-Kestrel (possible effort, substance 61)."
+      "text": "Scout spotted JaumeMarRib/foxhound-Kestrel (possible effort, substance 60)."
     },
     {
       "date": "2026-12-10",
@@ -11979,7 +11987,7 @@
     {
       "date": "2026-12-10",
       "kind": "new",
-      "text": "Scout spotted ajcorrea/Project-Radhan (possible effort, substance 70)."
+      "text": "Scout spotted ajcorrea/Project-Radhan (possible effort, substance 69)."
     },
     {
       "date": "2026-12-10",
@@ -12054,12 +12062,12 @@
     {
       "date": "2026-12-10",
       "kind": "new",
-      "text": "Scout spotted spacexjr/Netherite (possible effort, substance 51)."
+      "text": "Scout spotted RedLightDOWN/VIvidia (possible effort, substance 98)."
     },
     {
       "date": "2026-12-10",
       "kind": "new",
-      "text": "Scout spotted RedLightDOWN/VIvidia (possible effort, substance 98)."
+      "text": "Scout spotted spacexjr/Netherite (possible effort, substance 51)."
     },
     {
       "date": "2026-12-10",
@@ -12149,7 +12157,7 @@
     {
       "date": "2026-12-10",
       "kind": "new",
-      "text": "Scout spotted lobomfz/VIctory-xmem (possible effort, substance 83)."
+      "text": "Scout spotted larpalpatin/LarpCeption (possible effort, substance 90)."
     },
     {
       "date": "2026-12-10",
@@ -12393,17 +12401,38 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-10T05:01:15.664Z",
-    "lastSummary": "17 refreshed, 1 READMEs changed, 166 new candidates, 0 flagged.",
-    "lastDmcaCheck": "2026-12-10T05:01:15.664Z",
+    "lastRun": "2026-12-10T08:14:45.778Z",
+    "lastSummary": "17 refreshed, 0 READMEs changed, 168 new candidates, 1 flagged.",
+    "lastDmcaCheck": "2026-12-10T08:14:45.778Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
+    {
+      "title": "GTA 6 online launch timeline leaked: Here is when you can expect multiplayer trim to arrive in India",
+      "outlet": "Digit",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTzk0OFhDdHA0WHZ6ZTR3b2dyMDloeWp5NnZCUnFSUzRQMmc0djdrNWJFZDlSUmRUc0NJenQyMzB2NV9aSUttMm5SS1NPWnlzckptLTliRzJCeWFGdHNFQV9fLS10WlcwU01zbHplck1vZXpOeWhqOWhDSTJCbFkwZWVXVlNRdzZrdTV5V2Y1RWtxZzZLUzNxTVdWR3FHajVDVWxlNTlVdkFpWUpFS05IZ0ZJaWljd2NCMkJDUnNDNllCdHFkT2Jwc1N5MGxGS3pkRHhR0gHaAUFVX3lxTE9yUXQ5UUpmdUxMYWw0MFlnakNnYVd0czFDQll5QkZVTGhBLUJBYm1OYTlpbm85M09ka3dMZ0lKeV84SWh3bWxwd0lrVnJhalFRRjROdWoyS3p2Q0ViVmEtSXhRNEJZUGRjbjI3R1hzbTVuVFJYV0h3SUx6akw1MFY4c01wejliUFRRWGlhTE1ncENFYXBsSVEta2c5VGs1TWFUblhYUWd1SV8ya1EzUnlGRE9xRU9VOUx4azBUbW1KbW56N1NhTmlvaTBIN2k4Q0xVaGc3RHBOZEJR?oc=5",
+      "date": "2026-12-10T07:45:00.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "GTA 6 Leak: Is PlayStation’s Future at Risk?",
+      "outlet": "varindia",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbS1oVS04RHhjU3dtV01ORHNpYmEtVjdRZDQ4dVFtcHUzcTJvd3RjQ2JJNTFsa18zWmFqOEl4dzhpQ2kyeTJkU3kydFVSZnZ5OG9RSkFyU2doU2tGSG5LSjk5cFhOVGYwUnBER05vQk9tQmd0ek5JMlhXXy1uMHhPSWU3QkRkQWZRaXc?oc=5",
+      "date": "2026-12-10T06:59:54.000Z",
+      "via": "Google News"
+    },
     {
       "title": "GTA 6 PC Release: Rockstar SteamDB Listings Spark Talk",
       "outlet": "destroy all fanboys!",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSTMtbnpmeG5rRml1eExVYzBUcmxUUmxFcnhkUU9vVGZfbl9SaUlmaVBBRFRHUWFGUURRUHc5a0Q5aGtmem81UHFUcVdRVGNvWEluVEhvN3Vvc2xzN3JVcWk3dlNnNktUemYteWphLXVSUnEyVDdsSzJsSnRxUmtWX1AwZXFvMVFFTGNr?oc=5",
       "date": "2026-12-10T03:47:23.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "GTA 6 PC Release Speculation Mounts After New Rockstar Steam Updates",
+      "outlet": "OpenCritic",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZEIzUGRUYl90QlgwMGIyTFJicm51NU9tUWZaLTZsWUJZNVl2YmNpdVRWX0lZeXFnN1lWV1E3MkdvYXpPc2FWZV9raGNsdUVkNDlZWWZOU0FldW1KWGlYa3lGUnhxbWVKZnlEOEdkdUVuQmROUmZUaGNva09VV2swSUlVRU1HaGthSnJfQmVGa21MLUZmcjNob1F1X3JPZUg0TktjVQ?oc=5",
+      "date": "2026-12-10T03:42:11.000Z",
       "via": "Google News"
     },
     {
@@ -12491,6 +12520,13 @@
       "via": "Google News"
     },
     {
+      "title": "Game Awards 2026 predictions: GTA 6 on PC, Divinity, and a new Warlock trailer make my top 10 shortlist",
+      "outlet": "GamesRadar+",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc0wxbHpuaHBzNGhMcVJpb2xlek4waXZOM1ZTb24wS3Z2VTJxd2N5WWh5d2VtZ2RySmNlRVNpRk04OUhNeE14dTk5RjQyLW1wSnFKV0dKM3BtR0VXVW1CSUh4ZUltMGlxTVFQbHJiVVlnRW9nMF9zNHdRSVh4Q2MtanVXMjNVV2lw?oc=5",
+      "date": "2026-12-09T14:59:41.000Z",
+      "via": "Google News"
+    },
+    {
       "title": "GTA 6 Studio’s Placeholder Steam Listings Spark Hope for PC Release Happening Soon – Rumor",
       "outlet": "GamingBolt",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbGJMMHJDcnlLQnlwRHpIb1Rsa0YxVVFuNGRhZXg4VXRMZ25sOXBLa0Jjak9hcF9udGR6SUlDSTdkb0lEMXRobXRQMHNyNDRzZlV5eDhIZ0JMcm1wSjJ1NE44OXlUWl9yeExJRFFGX2x3LURTNnR1cUQxLTBmblc4aTJ3MldacFBzb25POE5iNUV6elZnRE56ZndDZUNKVHBLY0doQ1hVN2VZVW00cjhj?oc=5",
@@ -12523,6 +12559,13 @@
       "outlet": "MARCA",
       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMXF3ZFIwNU02aHhRajhDMEZMQWoyWEl5QjlyMlVlVHR0QXNISVhCbFpWaURSSm5TcGZBUTZQeWhyUVM4TU5wbW5pcTlrUFBROG4zNHZTRTh3QlZIc2wxUEg5RmFVR21wbHVrVnNscjREZ0lnS2dBYzcwa252dWV3U2pfUFNicnd0dXNjeWxTS0dlZGJuM2JPWVdBdnRnaEhVUGR2Qjktam4taVZZWV91NjJCQVpENlFqNDZpVmhWazA2TkdHZnZMRUhPRHBwZzNCalFpR2R3RmVpbHZwbVRBNWpWZE9MUdIB5gFBVV95cUxQZWtGRm5jdTlHRFdheXh4WUx5dWNaVWlZWVk3MHQwUFpTM0xQZmZVVFBhYU9ibFVGeWVRT1NiYWNxRTZjT09FU0otWjBCZ0EtQTVDd2NtMjZ1aDlQMHBnRUVHbjhQN2RJcnJaUFQ5cWN3ZVlEQ1hnZUkyc3ZLZC1tLTMwWHlELWZpWkZCd2kxTy1NaEVRQXRYQnY5aWdhc2JJLXFsNDN1SmNzNUZfVThGT2VNclpONVJQRGo5RlB6WlVrUnpaUC1zcHZaMzU1bWg4YTFIQlVHNWd0U2Y2SERQQzRraUNodw?oc=5",
       "date": "2026-12-09T13:32:57.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "GTA 6 PC hopium surges as 44 Rockstar ValveTestApps appear on Steam ahead of The Game Awards – but after investigating every single one of them, I wouldn't get your hopes up",
+      "outlet": "GamesRadar+",
+      "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPTUk2a041MVJPQ2x5aWRpamtKYW1XYnlnWEFTSkdPU21tYlRGYkJOY2NabVoybXB5REk3azRpaDFfSFAzVEd2SWxCMjh3aVlZLVZOeExjdTJsandKNWdLLXJQXzRuTUtfNGVnLWtYakszZkpyX3RHTTZEYUpWeHJhSDEzaVEzWTFpUVVpVTVTMDZ4c190TEt4RHN1aTZ3NFJaa3p1OENabDNXS2dTSnN2NkVMaXhpRk1ReUY3NWhmYk85M2V4SVJCQjZMYVo5WjdKX1hTT1hpYUpmZkN4bkM2OVRiODRsemtuMWdrRi1LMkZpU01JMF9tYW5HYjkzWjhNcjZGeFBDRm1LWkdtVFNfN0hmSnh4eFQ5UFhXUk5mR0ZuSG8ycFV3djFtZzlfckVUd0o5NGIzaVc0NlowV2J6RG93?oc=5",
+      "date": "2026-12-09T12:48:04.000Z",
       "via": "Google News"
     },
     {
@@ -12570,44 +12613,9 @@
     {
       "title": "GTA 6 PC Reveal Hopes Rise After Mysterious Rockstar North Steam Backend Update",
       "outlet": "Beebom",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQS3FIMzFSX21RYjU1WjN1eU9DRlAzN05IRTMySlhlWDZQR1Vralp1SlBOQ0pFNUg5d19mVkF1OEhTbkNST3dwS1FENm5DMS0zdjQxS2ZHUzVPY1VUc0NQZWwwM3V6MGE2X3gxRFI1UXR0Y1YwWGdlVTlqUXlHSHg0V1ZPQXYwUdIBhgFBVV95cUxQS3FIMzFSX21RYjU1WjN1eU9DRlAzN05IRTMySlhlWDZQR1Vralp1SlBOQ0pFNUg5d19mVkF1OEhTbkNST3dwS1FENm5DMS0zdjQxS2ZHUzVPY1VUc0NQZWwwM3V6MGE2X3gxRFI1UXR0Y1YwWGdlVTlqUXlHSHg0V1ZPQXYwUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWXhGOUxyYnZXWHNRNDlsWjRHQTZIUjh4LWVydlhxS0ptdFdYVTItTF9seXFOTE9ldmJLb1FuQ2JTLU1FZ3pHMDR2ZEVydFY3MU1Mc25DWGJKLTZZWUNrZGE4NUlCdmtzMHZnWFJoV2hrdjNCUngzWEViUTUyZGxfZ9IBhgFBVV95cUxQS3FIMzFSX21RYjU1WjN1eU9DRlAzN05IRTMySlhlWDZQR1Vralp1SlBOQ0pFNUg5d19mVkF1OEhTbkNST3dwS1FENm5DMS0zdjQxS2ZHUzVPY1VUc0NQZWwwM3V6MGE2X3gxRFI1UXR0Y1YwWGdlVTlqUXlHSHg0V1ZPQXYwUQ?oc=5",
       "date": "2026-12-09T09:03:51.000Z",
       "via": "Google News"
-    },
-    {
-      "title": "User Streams Unofficial PC Grand Theft Auto VI to a Tesla's Central Touchscreen",
-      "outlet": "Wisevoter",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVE8waFVlamdtNk1zdlI5OEFQUWkxTDFmd3FZcEtzV2ZPSnNnV0tJOERmVlkzdGstaVhPYm9kT3J0eEdCMWNoWlBvcHJKVXNHQURtdE00eF9uLVdPbmstWU9DQmZHcFZOSmJ6QWRoUDdMT0wyOURaMGhsdmpOdEJVSDJHQS00UzBwSGRJZA?oc=5",
-      "date": "2026-12-09T08:05:00.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA VI Port Hits 33 FPS on a GTX 1080 Ti, No Upscaling",
-      "outlet": "shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaUlhYjlfTjZzb1BWR3h2dU9fWW16bE5sOUZuTEp5N2R3dWFuWko2VWFESURVTFdkZ2tKTTB4c05PZGtQUlpUYlBTV3BaWWpEaFlxZXo0NU9lLWRkQ1FVTER1U0NsRUFKbVVySmR4TFFIajFNNDhrcnNRX1VDdTdLMUdwWHpwTnNIYlFHNnh3?oc=5",
-      "date": "2026-12-09T07:05:18.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Take-Two Chases Cloud Buyers and Shuts Down Pirates as GTA VI Sales Estimates Top 60 Million",
-      "outlet": "ad-hoc-news.de",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNT3VXanItYXJzd3NhTE9sY2xKMXVSYndkeWVOQTg0Slp5VERkZ185VFM2NklhdDBTbjhNdDNiTllqdkJJcHdlVXNhT0QxVnVDYUNaTHlyRXpjbzYzZ21iX1hQMWRBVDVJSkhqTlFwTFJjeGt5NW5BU0hGbG1mdFlFVTRnaHlObHJEbU9RSDVWUXdiTC1MRER0NHFBX09zRXVVa1hfaUhnTnE3ZjJaX3NrblJVeGhpcXB4NlFMdXZ4T0dILXpsbW1fMEtRYjNaUjAtVlBFbXNfOXdTVjVOQUdvRjlMRm5RZzdmWDdudzEtdzNNTU44TF84?oc=5",
-      "date": "2026-12-09T06:12:39.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 on PC Rumors: What to Expect and What's Just Hype",
-      "outlet": "PCMag",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FT1BzQlEyNGpZbWNNblVkWmtHd19rcEkzU21KaHNKem9oNGJwX01QdkhxWFZpbHFwMDJEZkpqTlB4bnF4b1VMdDZ0MFJuR01zdU9wTk9UY21MaEt5ZlQ2QjgtVmMxRmRxTTNEcXd5QXZkMlItUlNiZDNib2U1Zw?oc=5",
-      "date": "2026-12-09T05:26:00.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 PC release: Did Rockstar confirm 2027 launch? What Take-Two revealed, expected price, preorder, Steam availability",
-      "outlet": "Mint",
-      "link": "https://www.livemint.com/technology/gta-6-pc-release-did-rockstar-confirm-2027-launch-what-take-two-revealed-expected-price-preorder-steam-availability-11796815298900.html",
-      "date": "2026-12-09T05:19:00.000Z",
-      "via": "Bing News"
     }
   ],
   "dmca": [
